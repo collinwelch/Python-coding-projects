@@ -1,3 +1,0 @@
-town = 'Jacksonville'
-
-print(town)

@@ -1,4 +1,6 @@
 # SQLite practice for my library program's database
+# Note that the author plans to implement the following SQL concepts into his library program in Python
+# in December 2026 
 
 # importing SQLite and os module into the program 
 import sqlite3 
